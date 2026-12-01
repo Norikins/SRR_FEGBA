@@ -421,106 +421,106 @@ Art by Thorn[X]
 ## CecilName  
 Cecil[X]
 ## CecilDesc  
-A dedicated knight from Altea. He[N]
-strives to uphold justice and honor.[N]
+A young Altean cavalier who travels with[N]
+Marth to quell the rebellion in Grust.[N]
 Art by Obsidian_Daddy[X]
 
 ## RoderickName  
 Roderick[X]
 ## RoderickDesc  
-A loyal knight of Altea. He fights[N]
-with unwavering determination.[N]
+An aspiring knight of Altea. Of calm[N]
+demeanor. Luke's longtime friend.[N]
 Art by HunterAurzo[X]
 
 ## LukeName  
 Luke[X]
 ## LukeDesc  
-A confident and brash knight. He[N]
-seeks to prove his strength in battle.[N]
+An aspiring knight of Altea. Flirtatious.[N]
+Roderick's longtime friend and rival.[N]
 Art by HunterAurzo[X]
 
 ## RyanName  
 Ryan[X]
 ## RyanDesc  
-A young archer from Altea. He is[N]
-determined to follow his brother's path.[N]
+An archer of Altea's 7th Platoon. Like his[N]
+older brother, Gordin, he is a bit timid.[N]
 Art by HunterAurzo[X]
 
 ## MarishaName  
 Marisha[X]
 ## MarishaDesc  
-A compassionate cleric who heals[N]
-her allies with unwavering faith.[N]
+A lively young woman from Grust.[N]
+Acts younger than she is.[N]
 Art by RedBean[X]
 
 ## WarrenName  
 Warren[X]
 ## WarrenDesc  
-A skilled hunter from Macedon. He[N]
-fights to protect his homeland.[N]
+A somber hunter of Macedon. Prefers[N]
+solitude, but enlists in the rebel army.[N]
 Art by Thorn, AthenaBaer[X]
 
 ## YuliyaName  
 Yuliya[X]
 ## YuliyaDesc  
-A princess of Grust. She seeks to[N]
-restore her kingdom's honor.[N]
+The princess of Grust and Jubelo's elder[N]
+sister. Strong-willed and courageous.[N]
 Art by DonkinDo[X]
 
 ## JubeloName  
 Jubelo[X]
 ## JubeloDesc  
-A young prince of Grust. He aids[N]
-his sister, Yuliya, in their quest.[N]
+The timid prince of Grust who prefers[N]
+to avoid conflict. Brother of Yuliya.[N]
 Art by Rohan[X]
 
 ## SiriusName  
 Sirius[X]
 ## SiriusDesc  
-A masked knight with a mysterious[N]
-past. He fights with unmatched skill.[N]
+A wandering knight whose face[N]
+is always hidden under a mask.[N]
 Art by Atey[X]
 
 ## SamuelName  
 Samuel[X]
 ## SamuelDesc  
-A wandering mercenary seeking belonging.[N]
+A mercenary in Lang's employ.[N]
 Art by Renoud, Xenith, Blueeyguy,[N]
 Card, FEier, Nickt[X]
 
 ## PhinaName  
 Phina[X]
 ## PhinaDesc  
-A talented dancer who inspires her[N]
-allies with her graceful movements.[N]
+A self-confident dancer. The[N]
+swordsman Navarre saved her life.[N]
 Art by BatimaTheBat[X]
 
 ## ArlenName  
 Arlen[X]
 ## ArlenDesc  
-A fierce warrior from the north. She[N]
-battles to defend her people.[N]
+A mage of Khadein who sees Merric as[N]
+his rival. Wields powerful thunder magic.[N]
 Art by Kanna, AthenaBaer[X]
 
 ## SheenaName  
 Sheena[X]
 ## SheenaDesc  
-The princess of Gra. She strives to[N]
-lead her nation with wisdom and strength.[N]
+Princess of Gra, a failing realm. Feels[N]
+the heavy weight of her responsibility.[N]
 Art by BuskHusker[X]
 
 ## EremiyaName  
 Eremiya[X]
 ## EremiyaDesc  
-The leader of a shadowy[N]
-assassin group.[N]
+A bishop in service of Gharnef, and[N]
+leader of a group of assassins.[N]
 Art by WAve[X]
 
 ## ClarisseName  
 Clarisse[X]
 ## ClarisseDesc  
-A professional assassin[N]
-and master of stealth.[N]
+One of a group of assassins plotting[N]
+to kill Marth. Katarina's friend.[N]
 Art by Obsidian_Daddy[X]
 
 
@@ -533,78 +533,78 @@ Art by Obsidian_Daddy[X]
 ## NynaName  
 Nyna[X]
 ## NynaDesc  
-The princess of Archanea and sole[N]
-survivor of her royal family.[N]
+Princess of the holy kingdom of Archanea,[N]
+which was laid to waste by Dolhr.[N]
 Art by Thorn[X]
 
 ## FrostName  
 Frost[X]
 ## FrostDesc  
-A seasoned bishop from Macedon[N]
-who joins to protect his family.[N]
+A bishop of Macedon who worries[N]
+for his family's well-being.[N]
 Art by SaintRubenio[X]
 
 ## DiceName  
 Dice[X]
 ## DiceDesc  
-A wandering mercenary who loves[N]
-gambling but fights with skill.[N]
+A wandering sellsword in the employ of[N]
+Archanea. An inveterate gambler.[N]
 Art by Emperor_Haardin[X]
 
 ## MaliceName  
 Malice[X]
 ## MaliceDesc  
-A fierce swordswoman who travels[N]
-with her father, Dice.[N]
+A capable mercenary who works[N]
+together with her father, Dice.[N]
 Art by LuminescentBlade[X]
 
 ## CamusName  
 Camus[X]
 ## CamusDesc  
-A loyal knight of Grust, known as[N]
-the Sable Knight.[N]
+A knight who's devoted to his motherland,[N]
+Grust. Wields the lance Gradivus.[N]
 Art by Garytop[X]
 
 ## ReidenName  
 Reiden[X]
 ## ReidenDesc  
-A knight of Grust's Sable Order.[N]
-Joins Marth to protect the weak.[N]
+A member of the Sable Order of Grust.[N]
+Devoted to his commander, Camus.[N]
 Art by HunterAurzo[X]
 
 ## BelfName  
 Belf[X]
 ## BelfDesc  
-A loyal knight of Grust who fights[N]
-to uphold justice and duty.[N]
+A member of the Sable Order of Grust.[N]
+Devoted to his commander, Camus.[N]
 Art by HunterAurzo[X]
 
 ## RobertoName  
 Roberto[X]
 ## RobertoDesc  
-A Sable Knight and skilled horseman[N]
-from Grust who aids Marth.[N]
+A member of the Sable Order of Grust.[N]
+Devoted to his commander, Camus.[N]
 Art by HunterAurzo[X]
 
 ## KrisName  
 Kris[X]
 ## KrisDesc  
-A loyal knight of Altea, chosen as[N]
-Marth's personal bodyguard.[N]
+Hails from the Altean village of Sera.[N]
+Leader of the 7th Platoon.[N]
 Art by Atey, Arcth[X]
 
 ## KatarinaName  
 Katarina[X]
 ## KatarinaDesc  
-An assassin sent to infiltrate the[N]
-Altean knights, seeking redemption.[N]
+Reserved and harboring a dark secret,[N]
+this trainee tactician depends on others.[N]
 Art by Obsidian_Daddy[X]
 
 ## MichalisName  
 Michalis[X]
 ## MichalisDesc  
-The ambitious king of Macedon who[N]
-seeks power but loves his siblings.[N]
+The prince of Macedon who murdered[N]
+his own father to become king.[N]
 Art by BuskHusker[X]
 
 
@@ -614,316 +614,316 @@ Art by BuskHusker[X]
 ## SigurdName  
 Sigurd[X]
 ## SigurdDesc  
-A noble knight from Chalphy.[N]
-Seeks justice in a turbulent world.[N]
+Heir to Chalphy, descendant of the[N]
+crusader Baldr, and Seliph's father.[N]
 Art by LittleKyng[X]
 
 ## NaoiseName  
 Naoise[X]
 ## NaoiseDesc  
-A loyal knight of Chalphy.[N]
-Known for his steadfast dedication.[N]
+A retainer to Sigurd with strong[N]
+notions of chivalry and justice.[N]
 Art by LittleKyng[X]
 
 ## AlecName  
 Alec[X]
 ## AlecDesc  
-A cheerful knight from Chalphy.[N]
-Quick to aid friends in need.[N]
+A bright and sociable retainer to Sigurd.[N]
+Views Naoise as a close friend and rival.[N]
 Art by LittleKyng[X]
 
 ## ArdenName  
 Arden[X]
 ## ArdenDesc  
-A dependable knight from Chalphy.[N]
-Strong, loyal, and protective.[N]
+An armored knight from Chalphy.[N]
+Dreams of fighting on the front lines.[N]
 Art by LittleKyng[X]
 
 ## QuanName  
 Quan[X]
 ## QuanDesc  
-The prince of Leonster.[N]
-Defender of his homeland and allies.[N]
+Prince of Leonster and inheritor of the[N]
+lance Gae Bolg. Husband of Ethlyn.[N]
 Art by LittleKyng[X]
 
 ## EthlynName  
 Ethlyn[X]
 ## EthlynDesc  
-A noblewoman and healer.[N]
-Supports her family with grace.[N]
+The younger sister of Lord Sigurd of[N]
+Chalphy with an adventurous spirit.[N]
 Art by LittleKyng[X]
 
 ## FinnName  
 Finn[X]
 ## FinnDesc  
-A devoted knight of Leonster.[N]
-Unwavering loyalty to his lords.[N]
+An apprentice knight of Leonster sworn[N]
+to serve Quan. Joins Sigurd's forces.[N]
 Art by LittleKyng[X]
 
 ## LexName  
 Lex[X]
 ## LexDesc  
-A noble axefighter with a fierce spirit.[N]
-Values strength and freedom.[N]
+Second son of Duke Lombard of House[N]
+Dozel. Joins the army under Sigurd.[N]
 Art by LittleKyng[X]
 
 ## AzelleName  
 Azelle[X]
 ## AzelleDesc  
-A mage with a kind heart.[N]
-Seeks to use magic for good.[N]
+Half brother to the head of[N]
+House Velthomer, Arvis.[N]
 Art by LittleKyng[X]
 
 ## MidirName  
 Midir[X]
 ## MidirDesc  
-A gentle archer from Yngvi.[N]
-Devoted to protecting those he loves.[N]
+A knight of Yngvi. Harbors some[N]
+affection for Edain, a noblewoman.[N]
 Art by LittleKyng[X]
 
 ## EdainName  
 Edain[X]
 ## EdainDesc  
-A caring priestess from Yngvi.[N]
-Guides others with kindness.[N]
+A noble of Yngvi, and the twin sister[N]
+of Brigid. A kind-hearted cleric.[N]
 Art by LittleKyng[X]
 
 ## DewName  
 Dew[X]
 ## DewDesc  
-A young thief with a big heart.[N]
-Supports his allies from the shadows.[N]
+Was captured for his thievery but allowed[N]
+to escape with Edain at her request.[N] 
 Art by LittleKyng[X]
 
 ## AyraName  
 Ayra[X]
 ## AyraDesc  
-A fierce swordswoman from Isaach.[N]
-Fights with determination and honor.[N]
+Princess of Isaach, master of the sword,[N]
+and descendant of the crusader Od.[N]
 Art by Aeorys Kirru, Eden[X]
 
 ## DeirdreName  
 Deirdre[X]
 ## DeirdreDesc  
-A mysterious woman of great power.[N]
-Seeks peace above all else.[N]
+She lives hidden away in the Spirit Forest.[N]
+She lost the memories of her past.[N]
 Art by LittleKyng[X]
 
 ## JamkeName  
 Jamke[X]
 ## JamkeDesc  
-A prince and archer from Verdane.[N]
-Guided by a strong sense of justice.[N]
+The third prince of Verdane. Far more[N]
+rational than his two violent brothers.[N]
 Art by LittleKyng[X]
 
 ## ChulainnName  
 Chulainn[X]
 ## ChulainnDesc  
-A skilled swordsman from Isaach.[N]
-Driven by a code of honor.[N]
+A remarkably skilled myrmidon who fights[N]
+for prize money in the arena.[N]
 Art by LittleKyng[X]
 
 ## LachesisName  
 Lachesis[X]
 ## LachesisDesc  
-A princess and brave knight.[N]
-Protects those she loves dearly.[N]
+Lady of House Nordion. Adores[N]
+her older brother, Eldigan.[N]
 Art by LittleKyng[X]
 
 ## LewynName  
 Lewyn[X]
 ## LewynDesc  
-A bard with mysterious powers.[N]
-Guided by a hidden purpose.[N]
+Prince of Silesse. A descendant of Ced,[N]
+one of the 12 legendary crusaders.[N]
 Art by LittleKyng, Eden[X]
 
 ## SilviaName  
 Silvia[X]
 ## SilviaDesc  
-A lively dancer.[N]
-Supports her allies with grace.[N]
+A dancer who travels the world.[N]
+Descendant of the high priest Bragi.[N]
 Art by LittleKyng[X]
 
 ## ErinysName  
 Erinys[X]
 ## ErinysDesc  
-A pegasus knight from Silesse.[N]
-Courageous and loyal to her friends.[N]
+One of the Four Heavenly Knights of[N]
+Silesse and Annand's younger sister.[N]
 Art by LittleKyng[X]
 
 ## BeowolfName  
 Beowolf[X]
 ## BeowolfDesc  
-A brave mercenary knight.[N]
-Fights for his own ideals.[N]
+A wandering mercenary employed by[N]
+Macbeth, the sovereign of Infini.[N]
 Art by LittleKyng[X]
 
 ## BrigidName  
 Brigid[X]
 ## BrigidDesc  
-A skilled archer with a fiery spirit.[N]
-Protects those she holds dear.[N]
+Gallant and determined, she was[N]
+separated from her family as a child.[N]
 Art by LittleKyng[X]
 
 ## ClaudName  
 Claud[X]
 ## ClaudDesc  
-A noble priest of Edda.[N]
-Seeks wisdom and guidance for all.[N]
+The head of House Edda, a lineage of[N]
+clergy spanning generations.[N]
 Art by LittleKyng[X]
 
 ## MuirneName  
 Muirne[X]
 ## MuirneDesc  
-A priestess devoted to healing.[N]
-Compassionate and gentle in spirit.[N]
+Younger sister of Deimne. A girl from[N]
+Isaach who joins Seliph's cause.[N]
 Art by Melia[X]
 
 ## CreidneName  
 Creidne[X]
 ## CreidneDesc  
-A swordswoman with fierce resolve.[N]
-Protects those dear to her heart.[N]
+A myrmidon of Isaach and the twin sister[N]
+of Dalvin. Feels indebted to Shannan.[N]
 Art by Melia[X]
 
 ## DalvinName  
 Dalvin[X]
 ## DalvinDesc  
-A young swordsman with ambition.[N]
-Aims to grow in strength and honor.[N]
+A myrmidon of Isaach and the brother[N]
+of Creidne. Joins the liberation army.[N]
 Art by Melia[X]
 
 ## Oifey2Name  
 Oifey[X]
 ## Oifey2Desc  
-A seasoned knight and strategist.[N]
-Guides allies with wisdom.[N]
+A retainer of Chalphy who serves his[N]
+late lord, Sigurd, by raising his son.[N]
 Art by Melia[X]
 
 ## TristanName  
 Tristan[X]
 ## TristanDesc  
-A young knight with courage.[N]
-Fights to defend his homeland.[N]
+Son of a knight of Nordion who has been[N]
+separated from his younger sister.[N]
 Art by Melia[X]
 
 ## DeimneName  
 Deimne[X]
 ## DeimneDesc  
-An archer of strong resolve.[N]
-Seeks to prove himself in battle.[N]
+A bow-wielding knight of Isaach.[N]
+Joins Seliph's liberation army.[N]
 Art by Melia[X]
 
 ## JuliaName  
 Julia[X]
 ## JuliaDesc  
-A young mage with mystical powers.[N]
-Holds a deep sense of compassion.[N]
+A young woman who does not remember[N]
+her childhood. She later joins Seliph.[N]
 Art by Atey[X]
 
 ## FeeName  
 Fee[X]
 ## FeeDesc  
-A pegasus knight of gentle spirit.[N]
-Protects her allies from the skies.[N]
+Daughter of Erinys, of the Four Heavenly[N]
+Knights of Silesse. Seeks her brother.[N]
 Art by Melia[X]
 
 ## AmidName  
 Amid[X]
 ## AmidDesc  
-A young mage with determination.[N]
-Guided by a sense of justice.[N]
+The nephew of Tailtiu and descendant[N]
+of the crusader Thrud.[N]
 Art by Melia[X]
 
 ## IucharName  
 Iuchar[X]
 ## IucharDesc  
-A warrior with a heart of gold.[N]
-Loyal to those he respects.[N]
+The conceited second son of[N]
+Danann, duke of House Dozel.[N]
 Art by Melia[X]
 
 ## IucharbaName  
 Iucharba[X]
 ## IucharbaDesc  
-A proud warrior of Dozel.[N]
-Driven by his own ideals.[N]
+The righteous third son of[N]
+Danann, duke of House Dozel.[N]
 Art by Melia[X]
 
 ## Shannan2Name  
 Shannan[X]
 ## Shannan2Desc  
-A master swordsman of Isaach.[N]
-Guided by honor and loyalty.[N]
+The prince of Isaach, descendant of the Sword[N]
+Saint Od, and inheritor of the sword Balmung.[N]
 Art by Melia[X]
 
 ## DaisyName  
 Daisy[X]
 ## DaisyDesc  
-A cheerful thief with quick reflexes.[N]
-Supports allies in subtle ways.[N]
+A thief of Connacht and younger sister[N]
+of Asaello. Steals from the wealthy.[N]
 Art by Melia[X]
 
 ## JeanneName  
 Jeanne[X]
 ## JeanneDesc  
-A brave troubadour.[N]
-Courageous and true to her beliefs.[N]
+Daughter of a knight of Nordion who has[N]
+been separated from her older brother.[N]
 Art by Melia[X]
 
 ## AresName  
 Ares[X]
 ## AresDesc  
-A noble knight with a strong heart.[N]
-Fights to honor his family.[N]
+Eldigan's son and heir to Mystletainn.[N]
+He joined up with a mercenary captain.[N]
 Art by Melia[X]
 
 ## LayleaName  
 Laylea[X]
 ## LayleaDesc  
-A dancer with graceful movements.[N]
-Inspires courage in her allies.[N]
+A dancer who works in Dahna. She was[N]
+separated from her brother, Charlot.[N]
 Art by Melia[X]
 
 ## LindaName  
 Linda[X]
 ## LindaDesc  
-A mage with a caring nature.[N]
-Uses her powers to protect others.[N]
+Niece of Tailtiu and younger sister of[N]
+Amid. A mage with Friege's forces.[N]
 Art by Gator[X]
 
 ## AsaelloName  
 Asaello[X]
 ## AsaelloDesc  
-An archer with sharp aim.[N]
-Determined to prove his worth.[N]
+A highly skilled archer who works as an[N]
+assassin to protect his younger sister.[N]
 Art by Melia[X]
 
 ## HawkName  
 Hawk[X]
 ## HawkDesc  
-A skilled sage with a calm demeanor.[N]
-Uses magic to aid his friends.[N]
+A sage of Silesse and[N]
+older brother of Hermina.[N]
 Art by Sterling Glovner[X]
 
 ## HannibalName  
 Hannibal[X]
 ## HannibalDesc  
-A general of Thracia with strength.[N]
-Protects his homeland with pride.[N]
+A proud military man known as[N]
+the "Shield of Thracia."[N]
 Art by Melia[X]
 
 ## CharlotName  
 Charlot[X]
 ## CharlotDesc  
-A priest with a gentle heart.[N]
-Heals allies and offers wisdom.[N]
+A kind young man who was taken in as[N]
+an orphan and adopted by Hannibal.[N]
 Art by Melia[X]
 
 ## SeliphCharName  
 Seliph[X]
 ## SeliphCharDesc  
 Inheritor of the sacred sword Tyrfing.[N]
-savior in his time, but dislikes battle.[N]
+A savior in his time, but dislikes battle.[N]
 Art by Melia[X]
 
 ## AltenaName  
@@ -1007,8 +1007,8 @@ Art by Melia[X]
 ## TailtiuName  
 Tailtiu[X]
 ## TailtiuDesc  
-Niece of Bloom, ruler of Ulster[N]
-and duke of Friege.[N]
+A noble of Friege with an innocent[N]
+personality. Daughter of Reptor.[N]
 Art by BuskHusker[X]
 
 ## LeneName  
@@ -1023,99 +1023,99 @@ Art by Melia[X]
 ## LeifName  
 Leif[X]
 ## LeifDesc  
-A determined young prince of Leonster.[N]
-Fights to reclaim his homeland.[N]
+The son of Quan and Ethlyn, raised[N]
+by Finn. Rises up to lead an army.[N]
 Art by Melia[X]
 
 ## Finn2Name  
 Finn[X]
 ## Finn2Desc  
-A loyal knight and protector of Leif.[N]
-Skilled in combat and steadfast.[N]
+A servant of Leonster who swore his[N]
+loyalty to Leif's father, Quan.[N]
 Art by Melia[X]
 
 ## EyvelName  
 Eyvel[X]
 ## EyvelDesc  
-A strong warrior and resistance leader.[N]
-Fierce in battle and protective of allies.[N]
+Mistress of Fiana, leader of the[N]
+Freeblades. Took in Leif and company.[N]
 Art by Melia[X]
 
 ## HalvanName  
 Halvan[X]
 ## HalvanDesc  
-A brave warrior from the Gae Bolg.[N]
-Fights with a strong sense of duty.[N]
+A calm and collected member of the Fiana[N]
+Freeblades. Deeply respects Eyvel.[N]
 Art by Melia[X]
 
 ## OsianName  
 Osian[X]
 ## OsianDesc  
-A young warrior with a fierce spirit.[N]
-Seeks to prove himself on the battlefield.[N]
+A member of the Fiana Freeblades. Bright[N]
+and friendly, but quick to lose his temper.[N]
 Art by Melia[X]
 
 ## DagdarName  
 Dagdar[X]
 ## DagdarDesc  
-A tough mercenary with a heart of gold.[N]
-Values friendship and loyalty above all.[N]
+Former head of a band of brigands. Had[N]
+a change of heart after meeting Eyvel.[N]
 Art by Melia[X]
 
 ## TanyaName  
 Tanya[X]
 ## TanyaDesc  
-A spirited archer with a sharp aim.[N]
-Fights to protect those she loves.[N]
+Daughter of Dagdar, a former bandit.[N]
+Strong-willed and hotheaded.[N]
 Art by Melia[X]
 
 ## MartyName  
 Marty[X]
 ## MartyDesc  
-A gentle giant with incredible strength.[N]
-Protective of his friends and allies.[N]
+A subordinate of Dagdar and a former[N]
+bandit of the Mount Violdrake area.[N]
 Art by Melia[X]
 
 ## RonanName  
 Ronan[X]
 ## RonanDesc  
-An archer with a strong sense of justice.[N]
-He fights to defend the weak.[N]
+A hunter from the village Iz. Has a[N]
+strong sense for right and wrong.[N]
 Art by Melia[X]
 
 ## LifisName  
 Lifis[X]
 ## LifisDesc  
-A cunning thief skilled in stealth.[N]
-Uses his abilities to support his friends.[N]
+The head of a band of pirates who[N]
+terrorize the waters off the coast of Iz.[N]
 Art by Melia[X]
 
 ## SafyName  
 Safy[X]
 ## SafyDesc  
-A kind healer dedicated to her comrades.[N]
-Uses her magic to mend wounds in battle.[N]
+A cleric of the city of Tarrah.[N]
+Captured and held by pirates.[N]
 Art by Melia[X]
 
 ## BrightonName  
 Brighton[X]
 ## BrightonDesc  
-A dependable warrior with a strong will.[N]
-Fights for justice and his friends.[N]
+A former knight of Munster[N]
+who joined the Magi.[N]
 Art by Melia[X]
 
 ## MachyuaName  
 Machyua[X]
 ## MachyuaDesc  
-A fierce fighter known for her speed.[N]
-Determined to protect her homeland.[N]
+A member of the Magi, a group who[N]
+work toward freeing Munster.[N]
 Art by Melia[X]
 
 ## LaraName  
 Lara[X]
 ## LaraDesc  
-A skilled thief and resourceful ally.[N]
-Supports her friends with her cunning.[N]
+A thief and member of the Magi.[N]
+Once worked as a dancer.[N]
 Art by Melia[X]
 
 ## FergusName  
@@ -1128,71 +1128,71 @@ Art by Melia[X]
 ## KarinName  
 Karin[X]
 ## KarinDesc  
-A swift and skilled pegasus knight.[N]
-Uses her speed to outmaneuver foes.[N]
+Pegasus rider from Silesse searching[N]
+for the missing prince, Ced.[N]
 Art by Melia[X]
 
 ## DalsinName  
 Dalsin[X]
 ## DalsinDesc  
-A sturdy warrior with a strong defense.[N]
-Stands firm against any enemy.[N]
+An armored knight of Munster who[N]
+cherishes his younger sister and brother.[N]
 Art by Melia[X]
 
 ## AsbelName  
 Asbel[X]
 ## AsbelDesc  
-A talented mage with a kind heart.[N]
-Uses magic to aid his friends in need.[N]
+One of the Magi, and a disciple of Ced.[N]
+Swears to liberate Thracia beside Leif.[N]
 Art by Melia[X]
 
 ## NannaName  
 Nanna[X]
 ## NannaDesc  
-A devoted healer and Leif's companion.[N]
-Cares deeply for her friends' well-being.[N]
+Lachesis's daughter. A[N]
+charismatic young lady.[N]
 Art by Melia[X]
 
 ## HicksName  
 Hicks[X]
 ## HicksDesc  
-A loyal warrior with great strength.[N]
-Fights for justice and his comrades.[N]
+A knight of Munster who treasures[N]
+his family above all else.[N]
 Art by Sterling_Glovner[X]
 
 ## ShivaName  
 Shiva[X]
 ## ShivaDesc  
-A skilled swordmaster with grace.[N]
-Seeks to perfect his swordsmanship.[N]
+A mercenary of Sabang who is[N]
+hired by Lifis as a bodyguard.[N]
 Art by Sterling_Glovner[X]
 
 ## CarrionName  
 Carrion[X]
 ## CarrionDesc  
-A fierce warrior known for his resolve.[N]
-Protects his allies with determination.[N]
+Son of a paladin of Leonster.[N]
+Serves General Hannibal of Thracia.[N]
 Art by Frigid[X]
 
 ## SelphinaName  
 Selphina[X]
 ## SelphinaDesc  
-A noblewoman with a strong will.[N]
-Fights to uphold justice in her land.[N]
+A compassionate and cordial knight of[N]
+Leonster. To Leif, she is like family.[N]
 Art by Blademaster[X]
 
 ## Cain2Name  
 Cain[X]
 ## Cain2Desc  
-A brave knight with a sense of duty.[N]
-Strives to protect his comrades in battle.[N]
+ASon of two knights of Leonster, and a[N]
+close friend of Alva. An austere man.[N]
 Art by Dongus[X]
 
 ## Alva2Name  
 Alva[X]
 ## Alva2Desc  
-A loyal knight with great valor.[N]
-Always fights for his allies' safety.[N]
+Son of a knight of Leonster, and a close[N]
+friend of Cain. Cheerful and charismatic.[N]
 Art by LittleKyng[X]
 
 ## RobertName  
@@ -1205,183 +1205,183 @@ Art by Dongus[X]
 ## FredName  
 Fred[X]
 ## FredDesc  
-A strong and steadfast knight.[N]
-Stands guard for his friends and allies.[N]
+A paladin of Friege. Deeply loyal[N]
+to Olwen as her adjutant.[N]
 Art by Melia[X]
 
 ## OlwenName  
 Olwen[X]
 ## OlwenDesc  
-A swift and graceful mage knight.[N]
-Uses her magic to support her friends.[N]
+A mage knight of Friege and younger[N]
+sister of Reinhardt. Kempf taunts her.[N]
 Art by Garytop[X]
 
 ## MareetaName  
 Mareeta[X]
 ## MareetaDesc  
-A fierce warrior seeking her own path.[N]
-Determined and skilled in combat.[N]
+The foster daughter of Eyvel, leader of[N]
+Fiana, who freed her from a slave trader.[N]
 Art by Blademaster, BuskHusker[X]
 
 ## SalemName  
 Salem[X]
 ## SalemDesc  
-A wise sage with deep knowledge.[N]
-Uses his magic to guide and protect.[N]
+Although he was a priest of the Loptr[N]
+Church, his doubts drove him to leave it.[N]
 Art by Bluey[X]
 
 ## PerneName  
 Perne[X]
 ## PerneDesc  
-A cunning thief known for his agility.[N]
-Supports his allies with stealth and skill.[N]
+Leader of the Dandelion Bandits.[N]
+Observes a strict code.[N]
 Art by Sterling_Glovner[X]
 
 ## TinaName  
 Tina[X]
 ## TinaDesc  
-A clever girl with a knack for strategy.[N]
-Uses her wit to help her friends succeed.[N]
+A cleric from the city of Tarrah & Safy's[N]
+younger sister. Captured by Perne.[N]
 Art by Eden[X]
 
 ## TroudeName  
 Troude[X]
 ## TroudeDesc  
-A skilled warrior with a strong presence.[N]
-Fights bravely for his comrades' safety.[N]
+A skilled myrmidon who runs with the[N]
+Dandelion Bandits. Loyal to his chief.[N]
 Art by Sterling_Glovner[X]
 
 ## GladeName  
 Glade[X]
 ## GladeDesc  
-A wise strategist with keen insight.[N]
-Leads his friends with tactical brilliance.[N]
+A knight of Leonster who fights to[N]
+restore his homeland. Selphina’s husband.[N]
 Art by Eden[X]
 
 ## DeanName  
-Dean[X]
+Deen[X]
 ## DeanDesc  
-A mysterious warrior with great skill.[N]
-Fights to uncover the truth.[N]
+A wyvern rider of Thracia and older[N]
+brother of Eda. Keeps Linoan safe.[N]
 Art by Sterling_Glovner[X]
 
 ## EdaName  
 Eda[X]
 ## EdaDesc  
-A kind-hearted woman with healing magic.[N]
-Uses her skills to aid the wounded.[N]
+An apprentice wyvern rider of Thracia.[N]
+Joins a band of mercenaries in Tarrah.[N]
 Art by Sterling_Glovner[X]
 
 ## HomerName  
 Homer[X]
 ## HomerDesc  
-A brave warrior with a strong heart.[N]
-Fights for his friends and family.[N]
+A light-hearted and flirtatious bard. He[N]
+lends his aid to the defense of Tarrah.[N]
 Art by Sterling_Glovner[X]
 
 ## LinoanName  
 Linoan[X]
 ## LinoanDesc  
-A noblewoman with a strong spirit.[N]
-Supports her allies in battle.[N]
+A noblewoman who inherits her father's[N]
+wishes and leads the free city of Tarrah.[N]
 Art by mageknight404[X]
 
 ## RalphName  
-Ralph[X]
+Ralf[X]
 ## RalphDesc  
-A swift fighter with keen instincts.[N]
-Strikes quickly and effectively in combat.[N]
+A wandering mercenary with a firm[N]
+character and a subdued demeanor.[N]
 Art by Sterling_Glovner[X]
 
 ## IliosName  
 Ilios[X]
 ## IliosDesc  
-A skilled warrior known for his bravery.[N]
-Fights to protect the innocent.[N]
+A mage knight of Friege. Though born a[N]
+commoner, he hopes to attain nobility.[N]
 Art by Obsidian_Daddy[X]
 
 ## SleufName  
 Sleuf[X]
 ## SleufDesc  
-A wise sage with deep magical knowledge.[N]
-Guides allies with his intellect.[N]
+A compassionate devotee of the high[N]
+priest Bragi. Asks to join Leif's forces.[N]
 Art by TheGreatNothing[X]
 
 ## MishaName  
 Misha[X]
 ## MishaDesc  
-A spirited healer dedicated to her friends.[N]
-Uses her magic to support in battle.[N]
+A pegasus knight of Silesse.[N]
+Works as a mercenary.[N]
 Art by claire45[X]
 
 ## SaraName  
 Sara[X]
 ## SaraDesc  
-A talented mage with a gentle heart.[N]
-Uses her skills to aid those in need.[N]
+The granddaughter of Manfroy,[N]
+archbishop of the Loptr Church.[N]
 Art by Eden[X]
 
 ## ShannamName  
 Shannam[X]
 ## ShannamDesc  
-A mysterious rogue with unknown motives.[N]
-Skilled in stealth and combat.[N]
+A pretender who impersonates Shannan,[N]
+the prince of Isaach. Silver-tongued.[N]
 Art by Sterling_Glovner, Eden[X]
 
 ## MirandaName  
 Miranda[X]
 ## MirandaDesc  
-A determined woman with firm beliefs.[N]
-Fights for justice and her beliefs.[N]
+Princess of Ulster who was held hostage[N]
+by Grannvale. Strong-willed.[N]
 Art by Sterling_Glovner[X]
 
 ## XavierName  
 Xavier[X]
 ## XavierDesc  
-A wise strategist with vast experience.[N]
-Leads with intelligence and skill.[N]
+An armored knight and former[N]
+general of Leonster.[N]
 Art by Sterling_Glovner[X]
 
 ## AmaldaName  
 Amalda[X]
 ## AmaldaDesc  
-A compassionate healer with a gentle soul.[N]
-Cares deeply for her friends and allies.[N]
+A paladin of Friege. Works in secret[N]
+to rescue captured children.[N]
 Art by Sterling_Glovner[X]
 
 ## ConomorName  
 Conomor[X]
 ## ConomorDesc  
-A mighty warrior with great strength.[N]
-Fights fiercely for his homeland.[N]
+A count who serves House Ulster.[N]
+Forced to cooperate with the Empire.[N]
 Art by Sterling_Glovner[X]
 
 ## DiarmuidName  
 Diarmuid[X]
 ## DiarmuidDesc  
-A noble knight with a strong sense of justice.[N]
-Stands for honor and duty in battle.[N]
+A young man with the blood of House[N]
+Nordion. Nanna's older brother.[N]
 Art by Melia[X]
 
 ## SaiasName  
 Saias[X]
 ## SaiasDesc  
-A brave fighter with a strong heart.[N]
-Protects his friends with valor.[N]
+A priest of Velthomer; known as[N]
+one of the greatest tacticians.[N]
 Art by Atey, Arcth, Eden[X]
 
 ## CedName  
 Ced[X]
 ## CedDesc  
-A skilled mage with a sharp intellect.[N]
-Uses magic to protect his allies.[N]
+Son of Silesse's pegasus knight Erinys.[N]
+Stood up for the liberation of Munster.[N]
 Art by Melia[X]
 
 ## GalzusName  
 Galzus[X]
 ## GalzusDesc  
-A legendary warrior with unmatched skill.[N]
-Fights to defend his land and people.[N]
+Once a member of the royal House Ribaut,[N]
+his lineage traces back to House Isaach.[N]
 Art by Stitch[X]
 
 
@@ -1390,8 +1390,7 @@ Art by Stitch[X]
 ## GazzakName  
 Gazzak[X]
 ## GazzakDesc  
-A member of the Galder Pirates.[N]
-Led a violent invasion of Talys.[N]
+A Pirates of Galder
 Art by Thorn[X]
 
 ## GomerName  
