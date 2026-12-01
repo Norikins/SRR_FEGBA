@@ -321,99 +321,99 @@ Art by Atey[X]
 ## ArranName  
 Arran[X]
 ## ArranDedc
-A paladin living in an Altean village. 
-the past, he captained a band of knights.[N]
+A paladin living in an Altean village.[N] 
+He once captained a band of knights.[N]
 Art by Thorn[X]
 
 ## XaneName  
 Xane[X]
 ## XaneDesc  
-A shapeshifter with a playful side.[N]
-Supports Marth with unique abilities.[N]
+A mysterious young man who can adopt[N]
+the appearance of others.[N]
 Art by Thorn[X]
 
 ## EstName  
 Est[X]
 ## EstDesc  
-The youngest of the pegasus sisters.[N]
-Brave and skilled with a lance.[N]
+Youngest of three sisters who are[N]
+pegasus knights for Macedon.[N]
 Art by RedBean[X]
 
 ## TikiName  
 Tiki[X]
 ## TikiDesc  
-A young dragon princess.[N]
-Aids Marth with her powerful breath.[N]
+A young manakete and the last living[N]
+member of the Divine Dragon tribe.[N]
 Art by BatimaTheBat[X]
 
 ## LorenzName  
 Lorenz[X]
 ## LorenzDesc  
-A seasoned general with wisdom.[N]
-Protects his homeland and Marth.[N]
+A general of Grust and old[N]
+friend of the king of Talys.[N]
 Art by Melia[X]
 
 ## EliceName  
 Elice[X]
 ## EliceDesc  
-Marth's caring older sister.[N]
-Aids him and supports his cause.[N]
+The princess of Altea and Marth's[N]
+older sister. Gharnef abducted her.[N]
 Art by Thorn[X]
 
 ## GotohName  
 Gotoh[X]
 ## GotohDesc  
-A powerful sage with great wisdom.[N]
-Guides Marth and aids his journey.[N]
+The legendary White Sage who[N]
+instructed Gharnef and Miloah.[N]
 Art by Thorn[X]
 
 ## FreyName  
 Frey[X]
 ## FreyDesc  
-A loyal knight of Altea.[N]
-Courageous and dedicated to Marth.[N]
+A knight of Altea. Makes every[N]
+effort to ensure Marth's escape.[N]
 Art by Thorn[X]
 
 ## NorneName  
 Norne[X]
 ## NorneDesc  
-A young archer from Altea.[N]
-Joins Marth's army with bravery.[N]
+A volunteer soldier of Altea.[N]
+Once an ordinary village girl.[N]
 Art by MK404[X]
 
 ## AthenaName  
 Athena[X]
 ## AthenaDesc  
-A fierce swordswoman with skill.[N]
-Speaks with a distinct accent.[N]
+A foreign warrior with a straightforward[N]
+personality. Speaks with an accent.[N]
 Art by Redbean[X]
 
 ## HoraceName  
 Horace[X]
 ## HoraceDesc  
-A knight of Macedon.[N]
-Loyal to his land and allies.[N]
+A general of Archanea who is forced[N]
+to follow the Dolhr Empire's orders.[N]
 Art by Garytop[X]
 
 ## EtzelName  
 Etzel[X]
 ## EtzelDesc  
-A sorcerer with a tragic past.[N]
-Joins Marth for a second chance.[N]
+A wandering sorcerer who lost[N]
+his beloved wife to the war.[N]
 Art by Thorn[X]
 
 ## YmirName  
 Ymir[X]
 ## YmirDesc  
-A strong man from the mountains.[N]
-Fights to protect his people.[N]
+A warrior from a remote region. Fights[N]
+to protect the people of his village.[N]
 Art by Thorn[X]
 
 ## NagiName  
 Nagi[X]
 ## NagiDesc  
-A mysterious dragon aiding Marth.[N]
-Holds ancient power within.[N]
+An enigmatic woman whom Marth[N]
+met in another world.[N]
 Art by Thorn[X]
 
 // fe3 
