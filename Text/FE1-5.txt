@@ -1390,7 +1390,8 @@ Art by Stitch[X]
 ## GazzakName  
 Gazzak[X]
 ## GazzakDesc  
-A Pirates of Galder
+A member of the Galder Pirates.[N]
+Led a violent invasion of Talys.[N]
 Art by Thorn[X]
 
 ## GomerName  
