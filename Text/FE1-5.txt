@@ -237,92 +237,92 @@ Art by BuskHusker[X]
 ## LindeName  
 Linde[X]
 ## LindeDesc  
-A mage with powerful magic.[N]
-Aids Marth in memory of her father.[N]
+Daughter of Pontifex Miloah from[N]
+Archanea. Inherited the light tome Aura.[N]
 Art by MK404, Nickt[X]
 
 ## JakeName  
 Jake[X]
 ## JakeDesc  
-A ballistician aiding Marth's forces.[N]
-Loyal and skilled with artillery.[N]
+A ballistician of Grust and Anna's lover.[N]
+An amicable man who despises war.[N]
 Art by Thorn[X]
 
 ## BoahName  
 Boah[X]
 ## BoahDesc  
-A senior bishop and advisor.[N]
-Supports Marth with magic and wisdom.[N]
+A bishop of Archanea who is imprisoned[N]
+in the capital after its fall to Dolhr.[N]
 Art by Thorn[X]
 
 ## TomasName  
 Tomas[X]
 ## TomasDesc  
-An archer fighting for Marth.[N]
-Brave and supportive in battle.[N]
+An Archanean archer who was being held[N]
+prisoner in his kingdom's capital.[N]
 Art by Thorn[X]
 
 ## DolphName  
 Dolph[X]
 ## DolphDesc  
-A knight loyal to his kingdom.[N]
-Fights to protect Altea and Marth.[N]
+A knight of Archanea who is imprisoned[N]
+in the capital after its fall to Dolhr.[N]
 Art by Thorn[X]
 
 ## MacellanName  
 Macellan[X]
 ## MacellanDesc  
-A knight who serves Altea.[N]
-Protects his allies with bravery.[N]
+An Archanean knight who was being held[N]
+prisoner in his kingdom's capital.[N]
 Art by Thorn[X]
 
 ## MidiaName  
 Midia[X]
 ## MidiaDesc  
-A noble knight fighting for justice.[N]
-Aids Marth's cause with valor.[N]
+A paladin of Archanea, & Astram's lover.[N]
+Taken hostage in the royal capital.[N]
 Art by Thorn[X]
 
 ## BeckName  
 Beck[X]
 ## BeckDesc  
-A ballistician joining Marth's army.[N]
-Skilled with artillery and loyal.[N]
+A former ballistician from Deil.[N]
+Takes the field to rescue Marth.[N]
 Art by Thorn[X]
 
 ## AstramName  
 Astram[X]
 ## AstramDesc  
-A fierce hero with a strong sense of duty.[N]
-Joins Marth to protect his homeland.[N]
+A hero of Archanea. Forced to cooperate[N]
+with the Dolhr Empire.[N]
 GratedShtick, Cardcafe, Nickt, CranJam[X]
 
 ## PallaName  
 Palla[X]
 ## PallaDesc  
-An experienced pegasus knight.[N]
-Fights for Macedon and justice.[N]
+Eldest of three sisters who are[N]
+pegasus knights for Macedon.[N]
 Art by RedBean[X]
 
 ## CatriaName  
 Catria[X]
 ## CatriaDesc  
-A loyal pegasus knight of Macedon.[N]
-Fights alongside her sisters.[N]
+Middle of three sisters who are[N]
+pegasus knights for Macedon.[N]
 Art by RedBean[X]
 
 ## SamsonName  
 Samson[X]
 ## SamsonDesc  
-A skilled hero with strong loyalty.[N]
-Aids Marth's cause for peace.[N]
+A famous gladiator who has settled[N]
+down in an Altean village.[N]
 Art by Atey[X]
 
 ## ArranName  
 Arran[X]
-## ArranDesc  
-A veteran knight aiding Marth.[N]
-Loyal and protective in battle.[N]
+## ArranDedc
+A paladin living in an Altean village. 
+the past, he captained a band of knights.[N]
 Art by Thorn[X]
 
 ## XaneName  
