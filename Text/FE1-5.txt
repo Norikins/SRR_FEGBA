@@ -1432,211 +1432,211 @@ Art by Thorn[X]
 ## BathysName  
 Bathys[X]
 ## BathysDesc  
-A deep-voiced warrior from the sea.[N]
-He commands with an iron will.[N]
+A pirate who pillaged a village[N]
+in Aurelis and kidnapped children.[N]
 Art by Thorn[X]
 
 ## HarmeinName  
 Harmein[X]
 ## HarmeinDesc  
-A seasoned soldier with a scarred past.[N]
-Follows orders without question.[N]
+A general of Macedon who commands[N]
+Princess Minerva and the Whitewings.[N]
 Art by Thorn[X]
 
 ## KannivalName  
 Kannival[X]
 ## KannivalDesc  
-A cruel commander who enjoys chaos.[N]
-Feared even by his own men.[N]
+A Grustian knight guarding a remote[N]
+castle on the border of Pyrathi.[N]
 Art by Thorn[X]
 
 ## MannuName  
 Mannu[X]
 ## MannuDesc  
-A barbarian chieftain from the mountains.[N]
-Wields brute force in battle.[N]
+The Manakete King of insular[N]
+Pyrathi. Despises trespassers.[N]
 Art by Thorn[X]
 
 ## ZharovName  
 Zharov[X]
 ## ZharovDesc  
-A silent and stoic warrior.[N]
-His gaze alone strikes fear.[N]
+A general of Macedon who holds[N]
+Maria prisoner in Castle Deil.[N]
 Art by Thorn[X]
 
 ## KhozenName  
 Khozen[X]
 ## KhozenDesc  
-A general of Dolhr's elite.[N]
-Fights with fanatical loyalty.[N]
+A sadistic Manakete, fanatically[N]
+devoted to Medeus and Dolhr.[N]
 Art by Thorn[X]
 
 ## HeimlerName  
 Heimler[X]
 ## HeimlerDesc  
-A minor officer with big ambitions.[N]
-Easily overlooked but dangerous.[N]
+A Grustian commander who oversees[N]
+the imprisoned Archanean knights.[N]
 Art by Thorn[X]
 
 ## VolzhinName  
 Volzhin[X]
 ## VolzhinDesc  
-A tactician with a flair for drama.[N]
-Always makes a grand entrance.[N]
+A bishop of Dolhr who leads the[N]
+imperial forces occupying Archanea.[N]
 Art by Thorn[X]
 
 ## DejaniraName  
 Dejanira[X]
 ## DejaniraDesc  
-A noble turned rogue.[N]
-Fights for reasons unknown.[N]
+A manipulative imperial knight who[N]
+blackmails Lord Horace of Archanea.[N]
 Art by Thorn[X]
 
 ## GrigasName  
 Grigas[X]
 ## GrigasDesc  
-A muscle-bound warrior of few words.[N]
-Strength is his only language.[N]
+Commander of Grust's Wooden Cavalry.[N]
+Operates elephantine ballistae.[N]
 Art by Thorn[X]
 
 ## JiolName  
 Jiol[X]
 ## JiolDesc  
-The once-ruler of Gra.[N]
-Known for his betrayal of Altea.[N]
+The King of Gra who betrayed Altea.[N]
+Disrespected even in the Dolhr Empire.[N]
 Art by Thorn[X]
 
 ## HollstadtName  
 Hollstadt[X]
 ## HollstadtDesc  
-A brutal axe-wielder of Valm.[N]
-Terrorizes foes on the front lines.[N]
+A General of Grust who holds the[N]
+gate of the captured Altea Castle.[N]
 Art by Thorn[X]
 
 ## MorzasName  
 Morzas[X]
 ## MorzasDesc  
-A manakete who serves Medeus.[N]
-Breathes devastation onto battlefields.[N]
+Mage dragon of the Basilisk clan who[N]
+cruelly rules Altea in Medeus's name.[N]
 Art by Thorn[X]
 
 ## DactylName  
 Dactyl[X]
 ## DactylDesc  
-A mysterious figure from the shadows.[N]
-He strikes silently, then vanishes.[N]
+A resourceful Grustian Lord managing[N]
+supplies. Manipulates Etzel to aid him.[N]
 Art by Thorn[X]
 
 ## SternlinName  
 Sternlin[X]
 ## SternlinDesc  
-An aloof mage with icy demeanor.[N]
-Powerful and precise in combat.[N]
+A Knight in Grust's elite Sable Order.[N]
+Commands the Sable Knights at Chiasmir.[N]
 Art by Thorn[X]
 
 ## LarissaName  
 Larissa[X]
 ## LarissaDesc  
-A quiet knight with a strong heart.[N]
-Defends her homeland fiercely.[N]
+A general loyal to Grust to the very[N]
+end. A patriot who never surrenders.[N]
 Art by Thorn[X]
 
 ## OrridyonName  
 Orridyon[X]
 ## OrridyonDesc  
-A ghostly presence in the enemy ranks.[N]
-His history is shrouded in fog.[N]
+A vassal of Macedon serving the[N]
+royal family. Loyal to his kingdom.[N]
 Art by Thorn[X]
 
 ## XemcelName  
 Xemcel[X]
 ## XemcelDesc  
-A sorcerer who commands dark forces.[N]
-His spells are as cruel as they are effective.[N]
+A mage dragon of Dolhr. Blames his woes[N]
+on humans despite never having met any.[N]
 Art by Thorn[X]
 
 ## MedeusName  
 Medeus[X]
 ## MedeusDesc  
-The Shadow Dragon and ruler of Dolhr.[N]
-Seeks to plunge the world into darkness.[N]
+King of the Earth Dragons, previously[N]
+defeated by the hero Anri.[N] 
 Art by Thorn[X]
 
 ## LumelName  
 Lumel[X]
 ## LumelDesc  
-A light-hearted trickster.[N]
-Uses charm and wit to disarm.[N]
+A Macedonian rebel eager to whet[N]
+his spear. Henchman of General Lykke.[N]
 Art by AlexYTXG[X]
 
 ## LykkeName  
 Lykke[X]
 ## LykkeDesc  
-A cleric with a sorrowful past.[N]
-She heals others to heal herself.[N]
+Macedonian General who incited a[N]
+rebellion against Minerva's rule.[N]
 Art by Thorn[X]
 
 ## GailName  
 Gail[X]
 ## GailDesc  
-A steadfast knight of the realm.[N]
-Never breaks formation.[N]
+A Macedonian Viking of Holm Beach.[N]
+Acts tough, but is in truth a coward.[N]
 Art by Thorn[X]
 
 ## TorusName  
 Torus[X]
 ## TorusDesc  
-A giant among men.[N]
-His footsteps shake the earth.[N]
+A ballistician serving General Lang.[N]
+Adept at calculating trajectory.[N]
 Art by Thorn[X]
 
 ## LangName  
 Lang[X]
 ## LangDesc  
-A ruthless governor of Khadein.[N]
-Feared for his cruelty and ambition.[N]
+An Archanean general who is appointed[N]
+to administer Grust. Misuses his position.[N]
 Art by Thorn[X]
 
 ## DallName  
 Dall[X]
 ## DallDesc  
-A mercenary with shifting loyalties.[N]
-Fights only for coin.[N]
+A thief looting treasures of the Fane of[N]
+Raman. Believes "finders, keepers."[N]
 Art by Kanna[X]
 
 ## YodelName  
 Yodel[X]
 ## YodelDesc  
-A devout bishop with a calm voice.[N]
-Guides others through faith.[N]
+A bishop serving Arlen. Shouts his[N]
+incantations to smite Khadein's enemies.[N]
 Art by Thorn[X]
 
 ## EibelName  
 Eibel[X]
 ## EibelDesc  
-A knight blinded by loyalty.[N]
-Follows orders without hesitation.[N]
+Archanean general. Not to be confused[N]
+with his blackmailed subordinate, Abel.[N]
 Art by Thorn[X]
 
 ## WillowName  
 Willow[X]
 ## WillowDesc  
-A calm and collected strategist.[N]
-Sees the field like a game board.[N]
+Archanean bishop specializing in long-[N]
+range magic & ambush reinforcements[N]
 Art by Thorn[X]
 
 ## NehringName  
 Nehring[X]
 ## NehringDesc  
-A former noble turned warlord.[N]
-Fights to restore his lost honor.[N]
+A loyal general of Archanea determined[N]
+to guard his kingdom from destruction.[N]
 Art by Thorn[X]
 
 ## GharnefName  
 Gharnef[X]
 ## GharnefDesc  
-A powerful sorcerer known[N]
-as the Dark Pontifex.[N]
+Hatched a scheme to revive the Shadow[N]
+Dragon, Medeus, and rule the world.[N]
 Art by Thorn[X]
 
 
