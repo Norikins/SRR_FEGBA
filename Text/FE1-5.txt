@@ -20,8 +20,8 @@ Art by Thorn[X]
 ## CaedaName  
 Caeda[X]
 ## CaedaDesc  
-Princess of Talys who's as talented[N]
-as she is charming.[N]
+Princess of Talys who's as talented at[N]
+manipulating men as she is charming.[N]
 Art by Nickt, Blueyguy[X]
 
 ## CainName  
@@ -643,7 +643,7 @@ Art by LittleKyng[X]
 Quan[X]
 ## QuanDesc  
 Prince of Leonster and inheritor of the[N]
-lance Gae Bolg. Husband of Ethlyn.[N]
+lance Gáe Bolg. Husband of Ethlyn.[N]
 Art by LittleKyng[X]
 
 ## EthlynName  
@@ -930,7 +930,7 @@ Art by Melia[X]
 Altena[X]
 ## AltenaDesc  
 Daughter of Quan and Ethlyn,[N]
-and inheritor of the Gae Bolg.[N]
+and inheritor of the Gáe Bolg.[N]
 Art by Melia[X]
 
 ## HerminaName  
@@ -941,7 +941,7 @@ and younger sister of Hawk.[N]
 Art by Melia[X]
 
 ## ScathachName  
-Scathach[X]
+Scáthach[X]
 ## ScathachDesc  
 Wielder of Astra, a secret technique[N]
 passed on to him from his mother, Ayra.[N]
@@ -1643,249 +1643,226 @@ Art by Thorn[X]
 
 // fe2 bosses 
 
-## GomerFE2Name  
-Gomer[X]
-## GomerFE2Desc  
-A brute who leads a band of rogues.[N]
-Known for his uncouth behavior.[N]
-Art by Hypergammaspaces[X]
-
 ## SlaydeName  
 Slayde[X]
 ## SlaydeDesc  
-A powerful mage from enemy ranks.[N]
-Wields dark magic with precision.[N]
+A Zofian noble.[N]
 Art by Hypergammaspaces[X]
 
 ## BarthName  
 Barth[X]
 ## BarthDesc  
-A grizzled soldier of enduring courage.[N]
-Fights tirelessly for his cause.[N]
+A pirate boss.[N]
 Art by Hypergammaspaces[X]
 
 ## GarthName  
 Garth[X]
 ## GarthDesc  
-A steadfast knight in close combat.[N]
-Known for disciplined defense.[N]
+Grieth's minion.[N]
 Art by Hypergammaspaces[X]
 
 ## ZaksonName  
 Zakson[X]
 ## ZaksonDesc  
-A cunning bandit chief at large.[N]
-Strikes without warning or mercy.[N]
+A soldier from the Rigelian Empire.[N]
 Art by Hypergammaspaces[X]
 
 ## BerkutName  
 Berkut[X]
 ## BerkutDesc  
-Cruel prince with a thirst for power.[N]
-Arrogant and skilled in combat.[N]
+A general from the Rigelian Empire.[N]
+Emperor Rudolf's nephew.[N]
 Art by Hypergammaspaces[X]
 
 ## WolffName  
 Wolff[X]
 ## WolffDesc  
-Savage warrior from a wilder clan.[N]
-Breaks shields with brutal strength.[N]
+Grieth's minion.[N]
 Art by Hypergammaspaces[X]
 
 ## DesaixName  
 Desaix[X]
 ## DesaixDesc  
-Aristocratic knight of excellence.[N]
-Sworn to uphold royal honor.[N]
+The chancellor of Zofia. Usurps control[N]
+of the kingdom in a coup d'état.[N]
 Art by Hypergammaspaces[X]
 
 ## BlakeName  
 Blake[X]
 ## BlakeDesc  
-Fearsome mercenary with dark past.[N]
-Stands as an unyielding foe.[N]
+A soldier from the Rigelian Empire.[N]
 Art by Hypergammaspaces[X]
 
 ## LawsonName  
 Lawson[X]
 ## LawsonDesc  
-Master tactician in military ranks.[N]
-Commands troops with sharp mind.[N]
+A soldier from the Rigelian Empire.[N]
 Art by Hypergammaspaces[X]
 
 ## MikhailName  
 Mikhail[X]
 ## MikhailDesc  
-Elven prince in the Deliverance.[N]
-Wields blade with fey finesse.[N]
+A cantor who serves the Duma Faithful.[N]
 Art by Hypergammaspaces[X]
 
 ## GazelleName  
 Gazelle[X]
 ## GazelleDesc  
-Dark Sorceress commanding demons.[N]
-Her presence chills the battlefield.[N]
+A soldier from the Rigelian Empire.[N]
 Art by Hypergammaspaces[X]
 
 ## GriethName  
 Grieth[X]
 ## GriethDesc  
-Massive warrior with a silent rage.[N]
-Destroys all that stand before him.[N]
+The self-proclaimed "king of all[N]
+brigands" in Zofia.[N]
 Art by Hypergammaspaces[X]
 
 ## TatarrahName  
 Tatarrah[X]
 ## TatarrahDesc  
-Formidable rebel of the liberation.[N]
-Fierce independence defines her.[N]
+An arcanist who serves the[N]
+Duma Faithful.[N]
 Art by Hypergammaspaces[X]
 
 ## GarciaFE2Name  
 Garcia[X]
 ## GarciaFE2Desc  
-Ex-gang leader turned royal guard.[N]
-Protects his charge with zeal.[N]
+A cantor who serves the Duma Faithful.[N]
 Art by Hypergammaspaces[X]
 
 ## SeazasName  
 Seazas[X]
 ## SeazasDesc  
-Skeletal general commanding undead hoards.[N]
-His laughter echoes through ruins.[N]
+A Gold Knight defending the[N]
+Rigellian Empire's border.[N]
 Art by Hypergammaspaces[X]
 
 ## XaizorName  
 Xaizor[X]
 ## XaizorDesc  
-The Black Fang's ruthless commander.[N]
-Orders sleek and deadly attacks.[N]
+A soldier from the Rigelian Empire.[N]
 Art by Hypergammaspaces[X]
 
 ## DolthName  
 Dolth[X]
 ## DolthDesc  
-Beastly warrior under monster band.[N]
-Relishes the chaos of battle.[N]
+A cantor who serves the Duma Faithful.[N]
 Art by Hypergammaspaces[X]
 
 ## MarlaName  
 Marla[X]
 ## MarlaDesc  
-Quick archer with an icy demeanor.[N]
-Lines enemies up with sharp arrows.[N]
+A witch who serves the Duma Faithful.[N]
+The eldest of three sisters.[N]
 Art by Hypergammaspaces[X]
 
 ## NuibabaName  
 Nuibaba[X]
 ## NuibabaDesc  
-Witch of dark and forbidden spells.[N]
-Twists magic to cruel ends.[N]
+An arcanist who serves the Duma[N]
+Faithful. [N]
 Art by Hypergammaspaces[X]
 
 ## JamilFE2Name  
 Jamil[X]
 ## JamilFE2Desc  
-Honor-bound cavalier with strong morals.[N]
-Defends with sword and steadfast heart.[N]
+An arcanist who serves the Duma[N]
+Faithful.[N]
 Art by Hypergammaspaces[X]
 
 ## JeromeName  
 Jerome[X]
 ## JeromeDesc  
-Gauntlet-wielding maniac in steel armor.[N]
-Thrives on the roar of battle.[N]
+A general of the Rigelian Empire.[N]
 Art by Hypergammaspaces[X]
 
 ## HestiaName  
 Hestia[X]
 ## HestiaDesc  
-Ariel's devoted follower with resolve.[N]
-Brings light and warmth in war.[N]
+A witch who serves the Duma Faithful.[N]
+The middle of three sisters.[N]
 Art by Hypergammaspaces[X]
 
 ## MagnusName  
 Magnus[X]
 ## MagnusDesc  
-Dark lord commanding armies bold.[N]
-Crushes opposition with sheer might.[N]
+A soldier from the Rigelian Empire.[N]
 Art by Hypergammaspaces[X]
 
 ## MuellerFE2Name  
 Mueller[X]
 ## MuellerFE2Desc  
-Mystic summoner of dragons' power.[N]
-Calls forth draconic allies.[N]
+A soldier from the Rigelian Empire.[N]
 Art by Hypergammaspaces[X]
 
 ## RudolfName  
 Rudolf[X]
 ## RudolfDesc  
-Emperor with iron grip on throne.[N]
-Ruthless in all political wars.[N]
+The stern, commanding Emperor of Rigel.[N]
+Father of Alm and uncle of Berkut.[N]
 Art by Hypergammaspaces[X]
 
 ## RineaName  
 Rinea[X]
 ## RineaDesc  
-Blue dragon princess of mystery.[N]
-Her sorrow lingers in silence.[N]
+Daughter of a noble Rigelian house.[N]
+Berkut's betrothed.[N]
 Art by Hypergammaspaces[X]
 
 ## HadesName  
 Hades[X]
 ## HadesDesc  
-Godlike being of death and night.[N]
-His gaze freezes mortal hearts.[N]
+A knight who serves the Duma Faithful.[N]
 Art by Hypergammaspaces[X]
 
 ## CerberusName  
 Cerberus[X]
 ## CerberusDesc  
-Three-headed hellhound of myth.[N]
-Guardian of the underworld gate.[N]
+A dread fighter who serves the[N]
+Duma Faithful.[N]
 Art by Hypergammaspaces[X]
 
 ## NaberiusName  
 Naberius[X]
 ## NaberiusDesc  
-Fiendish general of invaders.[N]
-Spreads fear wherever he treads.[N]
+A dread fighter who serves the[N]
+Duma Faithful.[N]
 Art by Hypergammaspaces[X]
 
 ## AurumName  
 Aurum[X]
 ## AurumDesc  
-Masked mage in shimmering gold robes.[N]
-Master of illusion spells.[N]
+A bow knight who serves the[N]
+Duma Faithful.[N]
 Art by Hypergammaspaces[X]
 
 ## ArgentumName  
 Argentum[X]
 ## ArgentumDesc  
-Silver-armored knight of grace.[N]
-Defends allies with noble heart.[N]
+A bow knight who serves the[N]
+Duma Faithful.[N]
 Art by Hypergammaspaces[X]
 
 ## GharnName  
 Gharn[X]
 ## GharnDesc  
-Archfiend blooded in kingly line.[N]
-Wields dark power with cunning.[N]
+An arcanist who serves the Duma[N]
+Faithful.[N]
 Art by Hypergammaspaces[X]
 
 ## JedahName  
 Jedah[X]
 ## JedahDesc  
-Immortal mage from Valentina.[N]
-Commands death and rebirth forces.[N]
+The high priest of the Duma Faithful,[N]
+a group influential in northern Valentia.[N]
 Art by L95[X]
 
 ## DumaName  
 Duma[X]
 ## DumaDesc  
-Dragon god turned mortal man.[N]
-Powerful yet burdened by pride.[N]
+A divine dragon who founded the[N]
+Rigelian Empire.[N]
 Art by L95[X]
 
 
@@ -1900,557 +1877,654 @@ Art by L95[X]
 ## DimaggioName  
 Dimaggio[X]
 ## DimaggioDesc  
-Bandit captain with dreams of grandeur.[N]
-Crude tactics, but fierce in battle.[N]
+A commander of Verdane serving Prince[N]
+Munnir. Has his men plunder villages.[N]
 Art by WAve[X]
 
 ## GerrardName  
 Gerrard[X]
 ## GerrardDesc  
-Ambitious rogue knight of dubious loyalty.[N]
-Fell from grace in search of power.[N]
+An uncouth fighter of Verdane who[N]
+believes archery is cowardly.[N]
 Art by LittleKyng[X]
 
 ## CimbaethName  
 Cimbaeth[X]
 ## CimbaethDesc  
-Dark druid from the mountain wilds.[N]
-Whispers of madness cling to his name.[N]
+The second prince of Verdane. He takes[N]
+Shannan, the prince of Isaach, hostage.[N]
 Art by LittleKyng[X]
 
 ## MunnirName  
 Munnir[X]
 ## MunnirDesc  
-Savage warrior who revels in chaos.[N]
-Known for torching villages without mercy.[N]
+The despotic and aggressive[N]
+crown prince of Verdane.[N]
 Art by LittleKyng[X]
 
 ## SandimaName  
 Sandima[X]
 ## SandimaDesc  
-High priest of a forsaken cult.[N]
-Harnesses forbidden magic to rule.[N]
+A mage of the Loptr Church. Scheming[N]
+Advisor to King Batu of Verdane.[N]
 Art by LittleKyng[X]
 
 ## ElliotName  
 Elliot[X]
 ## ElliotDesc  
-Arrogant noble spurned by royalty.[N]
-Seeks vengeance with sword and fire.[N]
+A noble of Heirhein who desires to[N]
+wed Princess Lachesis of Nordion.[N]
 Art by LittleKyng[X]
 
 ## PhilipName  
 Philip[X]
 ## PhilipDesc  
-Knight loyal to a corrupt regime.[N]
-Fights with misguided ideals of honor.[N]
+A General of Heirhein who staunchly[N]
+defends Lord Boldor and his lands.[N]
 Art by LittleKyng[X]
 
 ## BoldorName  
 Boldor[X]
 ## BoldorDesc  
-Greedy baron hoarding wealth and power.[N]
-Crushed peasants beneath iron rule.[N]
+Lord of Heirhein and Elliot's father.[N]
+Bindly loyal to King Chagall.[N] 
 Art by LittleKyng[X]
 
 ## MacbethName  
 Macbeth[X]
 ## MacbethDesc  
-Petty lord driven by paranoia.[N]
-His greed sealed his tragic downfall.[N]
+Greedy, threacherous lord of Infini who[N]
+hires brigands to rob villages for him.[N]
 Art by LittleKyng[X]
 
 ## VoltzName  
 Voltz[X]
 ## VoltzDesc  
-Mercenary commander with a grim past.[N]
-Wields a blade for coin, not cause.[N]
+A fellow mercenary and friend of Beowulf.[N]
+Loyal to his employer, currently Macbeth.[N]
 Art by LittleKyng[X]
 
 ## ClementName  
 Clement[X]
 ## ClementDesc  
-Cleric twisted by holy zeal.[N]
-Believes war cleanses the sinful.[N]
+The Lord of Mackily. Conflicted in loyalty,[N]
+he ultimately seeks to protect Agustria.[N]
 Art by Melia[X]
 
 ## ZyneName  
 Zyne[X]
 ## ZyneDesc  
-Cavalier who enjoys the thrill of war.[N]
-Art by AeorysKirru, LittleKyng,[N]
+A knight of King Chagall. Hesitant, but[N]
+a proud and loyal warrior amidst battle.[N]
 VampireElf, Eden, Vyland[X]
 
 ## ChagallName  
 Chagall[X]
 ## ChagallDesc  
-Despotic ruler clinging to his crown.[N]
-His tyranny sparked a rebel flame.[N]
+The king of Agusti & leader of Agustria.[N]
+Dethroned a more peace-loving king.[N]
 Art by LittleKyng[X]
 
 ## JacobiName  
 Jacobi[X]
 ## JacobiDesc  
-Scheming noble hiding behind allies.[N]
-Prefers others to do his killing.[N]
+Mercenary captain famed for his magic[N]
+sword. King Chagall pays him handsomely.[N]
 Art by SquareRootOfPi, Eden[X]
 
 ## EldiganName  
 Eldigan[X]
 ## EldiganDesc  
-Honorable knight torn by loyalty.[N]
-Fought for peace at terrible cost.[N]
+Ruler of Nordion. Wields the Demon Sword[N]
+in knightly devotion to any master.[N]
 Art by LittleKyng[X]
 
 ## PapilioName  
 Papilio[X]
 ## PapilioDesc  
-Masked assassin who strikes without warning.[N]
-Known only by the flutter of his cloak.[N]
+Thracian wyvern knight hired by Chagall.[N]
+Eager to earn Thracia glory.[N]
 Art by Nickt, Eden[X]
 
 ## PizarlName  
 Pizarl[X]
 ## PizarlDesc  
-Pirate king of a shattered fleet.[N]
-Lusts for treasure and conquest alike.[N]
+A pirate who knows a secret about[N]
+Brigid, and finds her unworthy to lead.[N]
 Art by LittleKyng[X]
 
 ## DobarlName  
 Dobarl[X]
 ## DobarlDesc  
-Towering brute with a gentle heart.[N]
-Forced into battle by cruel lords.[N]
+A pirate who feels betrayed after[N]
+learning the truth of Brigid's past.[N]
 Art by LittleKyng[X]
 
 ## CuvuliName  
 Cuvuli[X]
 ## CuvuliDesc  
-Desert mage with a venomous tongue.[N]
-Bitter and vengeful beyond reason.[N]
+A commander of Tofa's wind mages. He[N]
+prefers to use staves from a distance.[N]
 Art by LittleKyng[X]
 
 ## DithorbaName  
-Dithorba[X]
+Díthorba[X]
 ## DithorbaDesc  
-Proud pegasus knight lost to war.[N]
-Her ambition led her astray.[N]
+One of the Four Heavenly Knights of[N]
+Silesse. Comes to serve Lord Myos.[N]
 Art by VampireElf[X]
 
 ## MyosName  
 Myos[X]
 ## MyosDesc  
-Silent killer with poisoned blades.[N]
-His smile is the last thing you see.[N]
+Duke of Tófa who incites a rebellion[N]
+to seize the throne of Silesse.[N]
 Art by LittleKyng[X]
 
 ## PamelaName  
 Pamela[X]
 ## PamelaDesc  
-General who rose from humble roots.[N]
-Fights for a future free of nobles.[N]
+One of the Four Heavenly Knights of[N]
+Silesse. Rival of Annand & rebel knight.[N]
 Art by VampireElf[X]
 
 ## DonovanName  
 Donovan[X]
 ## DonovanDesc  
-Rebel turned warlord without cause.[N]
-Drunk on power, blind to justice.[N]
+Brutal rebel general serving Duke[N]
+Daccar. His men slaughter cilvilians.[N]
 Art by SquareRootOfPi, Eden[X]
 
 ## LamiaName  
 Lamia[X]
 ## LamiaDesc  
-Seductress leading a band of outlaws.[N]
-Charms her foes before striking.[N]
+A strong warrior and leader of[N]
+a band of skilled assassins.[N]
 Art by LittleKyng[X]
 
 ## DaccarName  
 Daccar[X]
 ## DaccarDesc  
-Schemer with eyes on the throne.[N]
-Brother to Bloom, but twice as cruel.[N]
+Duke of Zaxon who schemes to become[N]
+next King of Silesse. Brother of Myos.[N]
 Art by LittleKyng[X]
 
 ## SlayderName  
 Slayder[X]
 ## SlayderDesc  
-Cowardly knight who fears true battle.[N]
-Relies on others to fight in his stead.[N]
+Knight loyal to Duke Lombard of Dozel.[N]
+Pursues the falsely accused Lord Byron.[N] 
 Art by Eden[X]
 
 ## AndreyName  
 Andrey[X]
 ## AndreyDesc  
-Prince lost to ambition and rage.[N]
-His lance pierced friend and foe alike.[N]
+A noble of Yngvi, & the younger brother[N]
+of Edain. Harbors a treacherous ambition.[N]
 Art by LittleKyng, Eden[X]
 
 ## LombardName  
 Lombard[X]
 ## LombardDesc  
-Cold tactician loyal to no one.[N]
-Would burn the world to win.[N]
+The duke of Dozel, descendant of the[N]
+axe warrior Nál, & inheritor of Helswath.[N]
 Art by LittleKyng[X]
 
 ## MagornName  
 Magorn[X]
 ## MagornDesc  
-Axe-wielding bandit with a cruel laugh.[N]
-Thinks himself king of the hills.[N]
+Adjutant to King Travant of Thracia,[N]
+helping him ambush Leonster’s knights.[N]
 Art by Sterling_Glovner[X]
 
 ## VajaName  
 Vaja[X]
 ## VajaDesc  
-Knight who worships strength above all.[N]
-Fights to prove his worth.[N]
+A Mage Fighter serving Duke Arvis of[N]
+Velthomer. Long-range magic specialist.[N]
 Art by Sterling_Glovner[X]
 
 ## ReptorName  
 Reptor[X]
 ## ReptorDesc  
-Corrupt duke draped in stolen glory.[N]
-His lies drowned a kingdom in blood.[N]
+The duke of Friege, descendant of the[N]
+crusader Thrud, and inheritor of  Mjölnir.[N]
 Art by Axelloid, Eden[X]
 
 ## HaroldName  
 Harold[X]
 ## HaroldDesc  
-Faithful vassal to a doomed cause.[N]
-Met death with sword in hand.[N]
+A general of Dozel who discovered the[N]
+rebel base, striving to eliminate them.[N]
 Art by LittleKyng[X]
 
 ## SchmidtName  
 Schmidt[X]
 ## SchmidtDesc  
-Crude sellsword with a hunger for gold.[N]
-Bravery sold to the highest bidder.[N]
+Knight who King Dannan sent to crush[N]
+the rebels, leaving Ribaut unguarded.[N]
 Art by Sterling_Glovner[X]
 
 ## DanannName  
 Danann[X]
 ## DanannDesc  
-Slave-driving tyrant of the west.[N]
-Feared even by his own sons.[N]
+The greedy head of House Dozel,[N]
+firstborn son of Lombard.[N]
 Art by Melia[X]
 
 ## KutuzovName  
 Kutuzov[X]
 ## KutuzovDesc  
-Aged general with a bitter heart.[N]
-War is all he has left.[N]
+A priest of the Loptr Church and[N]
+guardian of the Shrine of Aed.[N]
 Art by Eden[X]
 
 ## LizaName  
 Liza[X]
 ## LizaDesc  
-Archer with a deadly aim and sharp wit.[N]
-Loyal only to the coin purse.[N]
+Prince Ishtore's tactician and lover.[N]
+Will fight to the death to protect Ishtore.[N]
 Art by LittleKyng[X]
 
 ## IshtoreName  
 Ishtore[X]
 ## IshtoreDesc  
-Tragic mage with a gentle soul.[N]
-Fought out of duty, not desire.[N]
+Son of Bloom and Hilda, and older brother[N]
+of Ishtar. A good-natured young man.[N]
 Art by Melia[X]
 
 ## JavarroName  
 Javarro[X]
 ## JavarroDesc  
-Bandit lord of the southern wastes.[N]
-Tales of his cruelty are sung in fear.[N]
+Mercenary captain who raised Ares.[N]
+Ultimately clashes with his adopted son.[N]
 Art by LittleKyng[X]
 
 ## BramselName  
 Bramsel[X]
 ## BramselDesc  
-Gluttonous duke with twisted tastes.[N]
-Wants to own all he sees.[N]
+Seedy merchant who used his wealth to[N]
+gain control of the Holy City of Dahna.[N]
 Art by Sterling_Glovner[X]
 
 ## VampaName  
 Vampa[X]
 ## VampaDesc  
-Dark priestess who drinks from shadows.[N]
-Whispers to gods long forgotten.[N]
+A fire mage of Friege. Meticulous[N]
+leader of her sisters Fetra and Eliu.[N]
 Art by Melia[X]
 
 ## FetraName  
 Fetra[X]
 ## FetraDesc  
-Griffon knight with a shattered past.[N]
-Flies to drown out the screams.[N]
+A wind mage of Friege. Somewhat more[N]
+emotional than her anayltical sisters.[N]
 Art by Melia[X]
 
 ## EliuName  
 Eliu[X]
 ## EliuDesc  
-Quiet tactician with a ruthless mind.[N]
-Strikes only when sure of victory.[N]
+A thunder mage of Friege. Zealously[N]
+confident in her efficiency in battle.[N]
 Art by Melia[X]
 
 ## BloomName  
 Bloom[X]
 ## BloomDesc  
-Duke of black sorcery and tyranny.[N]
-Used his own children as pawns.[N]
+Head of House Friege. Rules the northern[N]
+Thracian peninsula with an iron fist.[N]
 Art by Melia[X]
 
 ## MuhammadName  
 Muhammad[X]
 ## MuhammadDesc  
-Nomadic warlord who defies kings.[N]
-Rides to war beneath a crimson sky.[N]
+A general whom his own men fear over[N]
+any enemy. Beheads any who question him.[N]
 Art by LittleKyng[X]
 
 ## OvoName  
 Ovo[X]
 ## OvoDesc  
-Brutal killer who revels in pain.[N]
-The battlefield is his playground.[N]
+Mage Knight of Friege eager to prove[N]
+himself better than General Muhammad.[N]
 Art by SquareRootOfPi, Eden[X]
 
 ## IshtarName  
 Ishtar[X]
 ## IshtarDesc  
-Thunder goddess born of tragedy.[N]
-Loves deeply, fights without mercy.[N]
+Heir to Mjölnir. The descent of her love,[N]
+Julius, into the darkness troubles her. [N]
 Art by Melia[X]
 
 ## MaikovName  
 Maikov[X]
 ## MaikovDesc  
-Lancer known for unbreakable discipline.[N]
-He obeys every order without question.[N]
+A loyal general of Thracia determined[N]
+to guard his country from any invader.[N]
 Art by Eden[X]
 
 ## KanatzName  
 Kanatz[X]
 ## KanatzDesc  
-Desert mercenary with a code of honor.[N]
-Sells his blade but not his soul.[N]
+Loyal suboordinate of General Hannibal.[N]
+Devoted guardian of Hannibal's castle.[N]
 Art by Eden[X]
 
 ## DistlerName  
 Distler[X]
 ## DistlerDesc  
-Weasel of a man with too much power.[N]
-Prefers poison to open battle.[N]
+Thracian General loyal to King Travant,[N]
+who has him hold Hannibal's son hostage.[N]
 Art by Eden[X]
 
 ## TravantName  
 Travant[X]
 ## TravantDesc  
-King of the skies, feared and ruthless.[N]
-Will do anything for his people.[N]
+King of Thracia. He hatches a plan[N]
+to unite the entire peninsula.[N]
 Art by LittleKyng[X]
 
 ## MusarName  
 Musar[X]
 ## MusarDesc  
-Dark knight riding with cruel resolve.[N]
-Mercy was never in his nature.[N]
+Mage Knight leading Grannvale cavalry.[N]
+Descendant of the Crusader Ced.[N]
 Art by WAve, Eden[X]
 
 ## JudahName  
 Judah[X]
 ## JudahDesc  
-High priest of a false salvation.[N]
-Wields death as holy judgment.[N]
+Loptrian priest who mediates Thracia's[N]
+dealings with the Grannvale Empire.[N]
 Art by Eden[X]
 
 ## ArionName  
 Arion[X]
 ## ArionDesc  
-Wyvern prince bound by duty and blood.[N]
-Struggles beneath the weight of legacy.[N]
+Prince of Thracia, land of wyvern[N]
+knights. Son of King Travant.[N]
 Art by Melia[X]
 
 ## RiddaleName  
 Riddale[X]
 ## RiddaleDesc  
-Scout with eyes sharper than steel.[N]
-Loyal to a doomed rebellion.[N]
+A knight tired of hunting children.[N]
+Yearns for a proper fight instead.[N]
 Art by Garytop, Eden[X]
 
 ## HildaFE4Name  
 Hilda[X]
 ## HildaFE4Desc  
-Duchess drenched in blood and magic.[N]
-Her cruelty is spoken of in whispers.[N]
+Wife of Bloom, leader of House Friege.[N]
+Feared for her cruelty.[N]
 Art by Melia[X]
 
 ## MorriganName  
 Morrigan[X]
 ## MorriganDesc  
-Witch who sees the strings of fate.[N]
-Laughs as empires crumble.[N]
+A bishop of the Loptrian Cult. Carries[N]
+out child-hunts from Rados Castle.[N]
 Art by LittleKyng[X]
 
 ## JuliusName  
 Julius[X]
 ## JuliusDesc  
-Child of prophecy, heir to darkness.[N]
-His soul consumed by a dragon's will.[N]
+Prince of the Grannvale Empire. Was once[N]
+kind but suddenly came to a cruel nature.[N]
 Art by Melia[X]
 
 ## ZagamName  
 Zagam[X]
 ## ZagamDesc  
-Grave knight risen from forgotten wars.[N]
-Fights not for cause, but compulsion.[N]
+A member of the Loptrian cult[N]
+serving under Manfroy.[N]
 Art by Eden[X]
 
+## ArvisName  
+Arvis[X]
+## ArvisDesc  
+Duke of Velthomer, and descendant of[N]
+the crusader Fjalar and Maera.[N]
+Art by LittleKyng[X]
+
+## RobertoFE4Name  
+Roberto[X]
+## RobertoFE4Desc  
+A sellsword and bounty hunter employed[N]
+by Edda. Leads a cavalry unit.[N]
+Art by Eden[X]
+
+## BoyceName  
+Boyce[X]
+## BoyceDesc  
+Mercenary hired by Bishop Rodan of[N]
+Edda. Underestimates his foes.[N]
+Art by SquareRootOfPi[X]
+
+## RodanName  
+Rodan[X]
+## RodanDesc  
+Imperial bishop who rules Edda in the[N]
+absence of descendants of Bragi.[N]
+Art by Sterling_Glovner[X]
+
+## YupheelName  
+Yupheel[X]
+## YupheelDesc  
+Dark Bishop of Edda who twists the[N]
+Church to support his Loptrian cult.[N]
+Art by Sterling_Glovner[X]
+
+## FisherName  
+Fisher[X]
+## FisherDesc  
+Duke Brian’s knight who leads Dozel's[N]
+forces not part of the Grauritter.[N]
+Art by Eden[X]
+
+## BrianName  
+Brian[X]
+## BrianDesc  
+Firstborn son of Danann, duke of House[N]
+Dozel. Brother of Iuchar and Iucharba.[N]
+Art by Eden, Sterling_Glovner[X]
+
+## DagonName  
+Dagon[X]
+## DagonDesc  
+Dark Bishop who carries out the Loptrian[N]
+Church and Manfroy's interests in Dozel.[N]
+Art by Eden[X]
+
+## ScipioName  
+Scipio[X]
+## ScipioDesc  
+Head of House Yngvi, and son of Andrey.[N]
+Resents the fact that his father fell.[N]
+Art by Eden[X]
+
+## BaranName  
+Baran[X]
+## BaranDesc  
+Clueless Loptrian bishop of Friege.[N]
+Fails to discover Isthar's sabotage.[N]
+Art by Eden[X]
+
+## MengName  
+Meng[X]
+## MengDesc  
+Commander of three sisters who are[N]
+pegasus knights for the Weissritter.[N]
+Art by Melia[X]
+
+## BregName  
+Breg[X]
+## BregDesc  
+One of three sisters who are pegasus[N]
+knights for the Weissritter.[N]
+Art by Melia[X]
+
+## MeibelName  
+Meibel[X]
+## MeibelDesc  
+One of three sisters who are pegasus[N]
+knights for the Weissritter.[N]
+Art by Melia[X]
+
+## ManfroyName  
+Manfroy[X]
+## ManfroyDesc  
+The archbishop of the Loptr Church who[N]
+manipulates the Grannvale Empire.[N]
+Art by Melia[X]
 
 // fe5 
 
 ## WeissmanName  
 Weissman[X]
 ## WeissmanDesc  
-Sadistic officer with a taste for cruelty.[N]
-Rules the prison with an iron fist.[N]
+Raydrik’s minion who discovered Prince[N]
+Leif’s hiding place in the village Fiana.[N]
 Art by Sterling_Glovner[X]
 
 ## BucksName  
 Bucks[X]
 ## BucksDesc  
-Boisterous pirate who laughs in battle.[N]
-Drinks as hard as he fights.[N]
+A pirate strongman working for Lifis.[N]
+Disagrees with his tactician, August.[N]
 Art by CanDy[X]
 
 ## LobosName  
 Lobos[X]
 ## LobosDesc  
-Mercenary captain with no loyalty.[N]
-Only his paycheck earns his sword.[N]
+General of Munster who imprisons caught[N]
+children in the dreaded Kerberos' Gate.[N]
 Art by Eden[X]
 
 ## BandoleName  
 Bandole[X]
 ## BandoleDesc  
-Mountain bandit with a fearsome roar.[N]
-His ambushes are deadly and sudden.[N]
+A general guarding Munster castle,[N]
+the infamous [OpenQuote]Demon King's Castle.[CloseQuote][N]
 Art by Eden[X]
 
 ## TrumanName  
 Truman[X]
 ## TrumanDesc  
-Stoic general with unshakable calm.[N]
-Sees war as a necessary machine.[N]
+A general guarding Munster city.[N]
+Finds Munster's army inefficient.[N]
 Art by Sterling_Glovner[X]
 
 ## EisenauName  
 Eisenau[X]
 ## EisenauDesc  
-Elite knight known for brutal charges.[N]
-His armor bears no scratch unearned.[N]
+Paladin of Munster serving Raydrik.[N]
+Hopes to become a general like Truman.[N]
 Art by Eden[X]
 
 ## RumeiName  
 Rumei[X]
 ## RumeiDesc  
-Nomad prince shunned by his tribe.[N]
-Fights for honor stolen from him.[N]
+Mercenary fighting to support his[N]
+children. Hired by the bandit Gomez.[N]
 Art by CanDy[X]
 
 ## GomezName  
 Gomez[X]
 ## GomezDesc  
-Former soldier turned bitter bandit.[N]
-Blames the world for his fall.[N]
+Bandit of Violdrake who betrayed Dagdar[N]
+and led a revolt due to crop shortages.[N]
 Art by Eden[X]
 
 ## MerlockName  
 Merlock[X]
 ## MerlockDesc  
-Cruel mage who toys with his prey.[N]
-Seeks forbidden knowledge at any cost.[N]
+Thracian wyvern knight loyal to King[N]
+Travant, even when he's mistaken.[N]
 Art by Eden[X]
 
 ## DvorakName  
 Dvorak[X]
 ## DvorakDesc  
-Tactician who fights like a composer.[N]
-His battles unfold like tragic symphonies.[N]
+A silent Thracian wyvern knight. A loner[N]
+opposing Leif for unknown reasons.[N]
 Art by Eden[X]
 
 ## LargoFE5Name  
 Largo[X]
 ## LargoFE5Desc  
-Grizzled warrior with no home to return to.[N]
-His axe has tasted too much blood.[N]
+General of Friege's 22nd Division. Both[N]
+him and his friend, Olwen, dislike Kempf.[N]
 Art by Eden[X]
 
 ## OltophName  
 Oltoph[X]
 ## OltophDesc  
-Scheming minister with serpentine charm.[N]
-Plots with poison behind every smile.[N]
+A Bishop serving General Kempf of[N]
+Friege, ordered to fight to the death.[N]
 Art by SaintRubenio[X]
 
 ## CulloughName  
 Cullough[X]
 ## CulloughDesc  
-Cavalry leader with unmatched discipline.[N]
-Views mercy as weakness.[N]
+A Dandelion bandit tired of following[N]
+Perne's code of ethics. Preys on the weak.[N]
 Art by Eden[X]
 
 ## LisztName  
 Liszt[X]
 ## LisztDesc  
-Swordsman who believes in beauty and death.[N]
-Every duel is a performance to him.[N]
+Ambitious General of Friege seeking[N]
+glory. Insuboordinate liar & opportunist.[N]
 Art by Eden[X]
 
 ## BardacName  
 Bardac[X]
 ## BardacDesc  
-Savage berserker barely restrained by chains.[N]
-Unleashed in battle like a wild beast.[N]
+General of Friege's 8th legion. Comrade[N]
+of Colonel Paulus during siege of Tarrah.[N]
 Art by Eden[X]
 
 ## PaulusName  
 Paulus[X]
 ## PaulusDesc  
-Priest turned inquisitor, void of pity.[N]
-Burns the innocent in search of sin.[N]
+Veteran Colonel of Friege. Leads the[N]
+siege on Tarrah, but personally objects.[N]
 Art by Eden[X]
 
 ## McCloyName  
 McCloy[X]
 ## McCloyDesc  
-Veteran gunner from a forgotten era.[N]
-Still clings to ancient tactics.[N]
+Thracian wyvern knight sent by Travant[N]
+to capture Tarrah in Thraica’s name.[N]
 Art by Eden[X]
 
 ## CoddaName  
 Codda[X]
 ## CoddaDesc  
-Dark cultist driven by blind devotion.[N]
-Would sacrifice worlds for his god.[N]
+A bishop of the Loptr Church.[N]
+Dutiful and manipulative.[N]
 Art by Eden[X]
 
 ## EichmannName  
 Eichmann[X]
 ## EichmannDesc  
-Cruel jailor who enjoys suffering.[N]
-His chains are heavier than steel.[N]
+Sadistic enforcer of the Loptrians.[N]
+A killer who strikes from the shadows.[N]
 Art by Eden[X]
 
 ## ZyleName  
 Zyle[X]
 ## ZyleDesc  
-Drunken swordsman with uncanny reflexes.[N]
-Fights as if dancing through shadows.[N]
+A bandit as easygoing in his morality as in[N]
+his attitude. After any booty to be had.[N]
 Art by Eden[X]
 
 ## KempfName  
 Kempf[X]
 ## KempfDesc  
-Arrogant noble with delusions of grandeur.[N]
-Flees the moment battle turns.[N]
+General of the imperial army's 12th[N]
+division.  A man of ambition.[N]
 Art by Obsidian_Daddy[X]
 
 ## BrookName  
@@ -2586,103 +2660,6 @@ High priest of darkness incarnate.[N]
 Wields petrification to still the world.[N]
 Art by Sterling_Glovner[X]
 
-## ArvisName  
-Arvis[X]
-## ArvisDesc  
-Emperor forged by fire and ambition.[N]
-Burned both friend and foe alike.[N]
-Art by LittleKyng[X]
-
-## RobertoFE4Name  
-Roberto[X]
-## RobertoFE4Desc  
-Knight who dreams of knighthood's glory.[N]
-Struggles to stand out among elites.[N]
-Art by Eden[X]
-
-## BoyceName  
-Boyce[X]
-## BoyceDesc  
-Treacherous baron with a silver tongue.[N]
-Deals in lies more than blades.[N]
-Art by SquareRootOfPi[X]
-
-## RodanName  
-Rodan[X]
-## RodanDesc  
-Fearsome wyvern rider with ruthless aims.[N]
-Commands the skies with iron resolve.[N]
-Art by Sterling_Glovner[X]
-
-## YupheelName  
-Yupheel[X]
-## YupheelDesc  
-Pale sorcerer with twisted ideals.[N]
-Seeks to recreate the world in shadow.[N]
-Art by Sterling_Glovner[X]
-
-## FisherName  
-Fisher[X]
-## FisherDesc  
-Tactician who favors attrition and siege.[N]
-Slow to act, but hard to stop.[N]
-Art by Eden[X]
-
-## BrianName  
-Brian[X]
-## BrianDesc  
-Titan of a man wielding a sacred axe.[N]
-His fury shakes the battlefield.[N]
-Art by Eden, Sterling_Glovner[X]
-
-## DagonName  
-Dagon[X]
-## DagonDesc  
-Dark sea priest with a drowned gaze.[N]
-Claims to speak for ancient tides.[N]
-Art by Eden[X]
-
-## ScipioName  
-Scipio[X]
-## ScipioDesc  
-Young noble eager to prove himself.[N]
-His pride outweighs his talent.[N]
-Art by Eden[X]
-
-## BaranName  
-Baran[X]
-## BaranDesc  
-Old warrior from a fallen house.[N]
-Fights for a legacy long forgotten.[N]
-Art by Eden[X]
-
-## MengName  
-Meng[X]
-## MengDesc  
-Masked killer who never speaks.[N]
-Leaves only silence in his wake.[N]
-Art by Melia[X]
-
-## BregName  
-Breg[X]
-## BregDesc  
-Hill lord with a bloodstained spear.[N]
-Fights fiercely to protect his land.[N]
-Art by Melia[X]
-
-## MeibelName  
-Meibel[X]
-## MeibelDesc  
-Sorceress loyal to crown and cruelty.[N]
-Her magic twists the minds of men.[N]
-Art by Melia[X]
-
-## ManfroyName  
-Manfroy[X]
-## ManfroyDesc  
-Dark priest behind decades of war.[N]
-Puppetmaster of fate and flame.[N]
-Art by Melia[X]
 
 
 
